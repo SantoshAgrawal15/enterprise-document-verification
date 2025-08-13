@@ -1,0 +1,218 @@
+[
+  {
+    "variant": "Standard OTSU",
+    "config": "--oem 3 --psm 6 -c tessedit_char_whitelist=0123456789 ",
+    "text": "2 16071986 22501",
+    "length": 16
+  },
+  {
+    "variant": "Standard OTSU",
+    "config": "--oem 3 --psm 7 -c tessedit_char_whitelist=0123456789 ",
+    "text": "6",
+    "length": 1
+  },
+  {
+    "variant": "Standard OTSU",
+    "config": "--oem 3 --psm 8 -c tessedit_char_whitelist=0123456789 ",
+    "text": "23",
+    "length": 2
+  },
+  {
+    "variant": "Standard OTSU",
+    "config": "--oem 3 --psm 6",
+    "text": "INCOME TAX DEPARTMENT y GOVT. OF INDIA D MANIKANDAN BSR DURAISAMY we es rr ee, 16/07/1986 VELLLL Permanent Account Number BNZPM2501F fy Signature . va oe \u00bb ig Pd ry ra .",
+    "length": 169
+  },
+  {
+    "variant": "Standard OTSU",
+    "config": "--oem 3 --psm 13",
+    "text": "='3",
+    "length": 3
+  },
+  {
+    "variant": "Standard OTSU",
+    "config": "--oem 1 --psm 6",
+    "text": "INCOME TAX DEPARTMENT y GOVT. OF INDIA D MANIKANDAN BSR DURAISAMY we es rr ee, 16/07/1986 VELLLL Permanent Account Number BNZPM2501F fy Signature . va oe \u00bb ig Pd ry ra .",
+    "length": 169
+  },
+  {
+    "variant": "Adaptive Threshold",
+    "config": "--oem 3 --psm 6 -c tessedit_char_whitelist=0123456789 ",
+    "text": "0 5 2 101986 25012 8 6",
+    "length": 22
+  },
+  {
+    "variant": "Adaptive Threshold",
+    "config": "--oem 3 --psm 7 -c tessedit_char_whitelist=0123456789 ",
+    "text": "",
+    "length": 0
+  },
+  {
+    "variant": "Adaptive Threshold",
+    "config": "--oem 3 --psm 8 -c tessedit_char_whitelist=0123456789 ",
+    "text": "",
+    "length": 0
+  },
+  {
+    "variant": "Adaptive Threshold",
+    "config": "--oem 3 --psm 6",
+    "text": "Re\u201d SUE BEST NS ay aN NSS Tha ee ESI TI binconenaxpepment: eh \u201cCova ORINDIAY| i Seach pe Aa eg AL URS VARIO RS WEI Co abet SUAS SERENE Ae oe aa ENA _ ABIMANIKANDANI essere Sas ooo aRoe | URE ES se Hea et Nt Sp Ra a ES 5 ee haat WREST USS ae oe Un ar Eee PE SARE N I DURAISAMYS icecke ter Oe Sie se se vote arte ts oxy) : Pe IC NRE ROUGE ov Dee ete feet Gl0 TIM 98 Gy. teeny co Rue Galati ae REA: PRE amr Sree ee Con or RL ee SAU Seen iha' cep te ea trpncec coe opty | \u00a7 ES BNZPMOBO1 2S PERCE Re ARUN Ce SH see Oey By orgies MOE MoE US Foe: SNS Saad read a IeRO RARE OTR Conse SN ta rec reset ms Coreen ha 6 PD) ONIN Sy Se oer \u2018fe SIONMUIG eS ci Bie Sheen Rao ra iS ; REP Rea RUN ED COLE cao en NT EULA He Tong Mean Ge B ee EPR Wen es ce en atta Mune ee",
+    "length": 752
+  },
+  {
+    "variant": "Adaptive Threshold",
+    "config": "--oem 3 --psm 13",
+    "text": "En",
+    "length": 2
+  },
+  {
+    "variant": "Adaptive Threshold",
+    "config": "--oem 1 --psm 6",
+    "text": "Re\u201d SUE BEST NS ay aN NSS Tha ee ESI TI binconenaxpepment: eh \u201cCova ORINDIAY| i Seach pe Aa eg AL URS VARIO RS WEI Co abet SUAS SERENE Ae oe aa ENA _ ABIMANIKANDANI essere Sas ooo aRoe | URE ES se Hea et Nt Sp Ra a ES 5 ee haat WREST USS ae oe Un ar Eee PE SARE N I DURAISAMYS icecke ter Oe Sie se se vote arte ts oxy) : Pe IC NRE ROUGE ov Dee ete feet Gl0 TIM 98 Gy. teeny co Rue Galati ae REA: PRE amr Sree ee Con or RL ee SAU Seen iha' cep te ea trpncec coe opty | \u00a7 ES BNZPMOBO1 2S PERCE Re ARUN Ce SH see Oey By orgies MOE MoE US Foe: SNS Saad read a IeRO RARE OTR Conse SN ta rec reset ms Coreen ha 6 PD) ONIN Sy Se oer \u2018fe SIONMUIG eS ci Bie Sheen Rao ra iS ; REP Rea RUN ED COLE cao en NT EULA He Tong Mean Ge B ee EPR Wen es ce en atta Mune ee",
+    "length": 752
+  },
+  {
+    "variant": "Enhanced OTSU",
+    "config": "--oem 3 --psm 6 -c tessedit_char_whitelist=0123456789 ",
+    "text": "607986 225010 2",
+    "length": 15
+  },
+  {
+    "variant": "Enhanced OTSU",
+    "config": "--oem 3 --psm 7 -c tessedit_char_whitelist=0123456789 ",
+    "text": "",
+    "length": 0
+  },
+  {
+    "variant": "Enhanced OTSU",
+    "config": "--oem 3 --psm 8 -c tessedit_char_whitelist=0123456789 ",
+    "text": "",
+    "length": 0
+  },
+  {
+    "variant": "Enhanced OTSU",
+    "config": "--oem 3 --psm 6",
+    "text": "INCOME TAX DEPARTMENT @ GOVT. OF INDIA DMANIKANDAN.. Nag BES | DURAISAMY\u2019 RNR teo7A986. a PERLE \u201c Permanent AccountNumbor; aa BNZPM2501F 0 ee ae fae: 2 eS aOR a eg",
+    "length": 163
+  },
+  {
+    "variant": "Enhanced OTSU",
+    "config": "--oem 3 --psm 13",
+    "text": "=",
+    "length": 1
+  },
+  {
+    "variant": "Enhanced OTSU",
+    "config": "--oem 1 --psm 6",
+    "text": "INCOME TAX DEPARTMENT @ GOVT. OF INDIA DMANIKANDAN.. Nag BES | DURAISAMY\u2019 RNR teo7A986. a PERLE \u201c Permanent AccountNumbor; aa BNZPM2501F 0 ee ae fae: 2 eS aOR a eg",
+    "length": 163
+  },
+  {
+    "variant": "Number Region Focus",
+    "config": "--oem 3 --psm 6 -c tessedit_char_whitelist=0123456789 ",
+    "text": "",
+    "length": 0
+  },
+  {
+    "variant": "Number Region Focus",
+    "config": "--oem 3 --psm 7 -c tessedit_char_whitelist=0123456789 ",
+    "text": "",
+    "length": 0
+  },
+  {
+    "variant": "Number Region Focus",
+    "config": "--oem 3 --psm 8 -c tessedit_char_whitelist=0123456789 ",
+    "text": "",
+    "length": 0
+  },
+  {
+    "variant": "Number Region Focus",
+    "config": "--oem 3 --psm 6",
+    "text": "",
+    "length": 0
+  },
+  {
+    "variant": "Number Region Focus",
+    "config": "--oem 3 --psm 13",
+    "text": "oy",
+    "length": 2
+  },
+  {
+    "variant": "Number Region Focus",
+    "config": "--oem 1 --psm 6",
+    "text": "",
+    "length": 0
+  },
+  {
+    "variant": "Morphological Clean",
+    "config": "--oem 3 --psm 6 -c tessedit_char_whitelist=0123456789 ",
+    "text": "1 22501",
+    "length": 7
+  },
+  {
+    "variant": "Morphological Clean",
+    "config": "--oem 3 --psm 7 -c tessedit_char_whitelist=0123456789 ",
+    "text": "",
+    "length": 0
+  },
+  {
+    "variant": "Morphological Clean",
+    "config": "--oem 3 --psm 8 -c tessedit_char_whitelist=0123456789 ",
+    "text": "3",
+    "length": 1
+  },
+  {
+    "variant": "Morphological Clean",
+    "config": "--oem 3 --psm 6",
+    "text": "INCOME TAX DEPARTMENT \u00a9 @i = GOVT. OF INDIA D MANIKANDAN SP, 1 DURAISAMY whe we Permanem Account Number BNZPM2501F fy",
+    "length": 117
+  },
+  {
+    "variant": "Morphological Clean",
+    "config": "--oem 3 --psm 13",
+    "text": "='3",
+    "length": 3
+  },
+  {
+    "variant": "Morphological Clean",
+    "config": "--oem 1 --psm 6",
+    "text": "INCOME TAX DEPARTMENT \u00a9 @i = GOVT. OF INDIA D MANIKANDAN SP, 1 DURAISAMY whe we Permanem Account Number BNZPM2501F fy",
+    "length": 117
+  },
+  {
+    "variant": "CLAHE Enhanced",
+    "config": "--oem 3 --psm 6 -c tessedit_char_whitelist=0123456789 ",
+    "text": "2",
+    "length": 1
+  },
+  {
+    "variant": "CLAHE Enhanced",
+    "config": "--oem 3 --psm 7 -c tessedit_char_whitelist=0123456789 ",
+    "text": "",
+    "length": 0
+  },
+  {
+    "variant": "CLAHE Enhanced",
+    "config": "--oem 3 --psm 8 -c tessedit_char_whitelist=0123456789 ",
+    "text": "",
+    "length": 0
+  },
+  {
+    "variant": "CLAHE Enhanced",
+    "config": "--oem 3 --psm 6",
+    "text": "WCOME,TAX DEPARTMENT 5.2m. GON Ms SEND v GIMANIKENDAN ign ga ed ABN ZPMesn AI nee eile eh Be",
+    "length": 92
+  },
+  {
+    "variant": "CLAHE Enhanced",
+    "config": "--oem 3 --psm 13",
+    "text": "a",
+    "length": 1
+  },
+  {
+    "variant": "CLAHE Enhanced",
+    "config": "--oem 1 --psm 6",
+    "text": "WCOME,TAX DEPARTMENT 5.2m. GON Ms SEND v GIMANIKENDAN ign ga ed ABN ZPMesn AI nee eile eh Be",
+    "length": 92
+  }
+]
